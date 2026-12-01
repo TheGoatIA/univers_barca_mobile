@@ -14,7 +14,7 @@ dependencies:
     sdk: flutter
 
   # === STATE MANAGEMENT ===
-  flutter_bloc: ^9.1.1       # Gestion d'état BLoC
+  flutter_bloc: ^9.1.2       # Gestion d'état BLoC
   equatable: ^2.0.8          # Comparaison d'états sans boilerplate
 
   # === NAVIGATION ===
@@ -127,7 +127,7 @@ dev_dependencies:
 
   # === TESTS ===
   mocktail: ^1.0.4
-  bloc_test: ^10.0.0
+  bloc_test: ^10.0.1
 
   # === QUALITÉ ===
   flutter_lints: ^6.0.0
