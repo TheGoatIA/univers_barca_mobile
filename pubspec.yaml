@@ -27,7 +27,7 @@ dependencies:
   # === RÉSEAU ===
   chopper: ^8.5.1            # Client HTTP + intercepteurs
   http: ^1.7.0               # Client HTTP de base
-  http_parser: ^4.1.2        # Parseur HTTP
+  http_parser: ^4.1.3        # Parseur HTTP
   internet_connection_checker: ^3.0.1  # Détection connectivité
 
   # === BASE DE DONNÉES & STOCKAGE LOCAL ===
